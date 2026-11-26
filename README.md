@@ -6,6 +6,8 @@
 
 Docker-first, fully offline MCQ answering system for the BTC private-test evaluation.
 
+🥉 **Third Prize (Top 3), Vietnamese Student HackAIthon 2026**
+
 ![Python](https://img.shields.io/badge/Python-3.11-blue)
 ![Docker](https://img.shields.io/badge/Docker-Hub-blue)
 ![Status](https://img.shields.io/badge/Status-Final%20Submission-success)
